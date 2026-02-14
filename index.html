@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Brandon Woodard — XR interaction + applied AI. Multimodal systems spanning spatial audio, vision, and generative world models." />
+  <title>Brandon Woodard</title>
+
+  <!--
+    Aeonik is a commercial typeface.
+    To use it here:
+      1) Place your licensed files at:
+         /assets/fonts/Aeonik-Regular.woff2
+         /assets/fonts/Aeonik-Medium.woff2
+      2) Update @font-face in assets/styles.css if your filenames differ.
+  -->
+
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+
+<body data-route="home">
+  <canvas id="xr-canvas" aria-hidden="true"></canvas>
+
+  <div class="app">
+    <header class="topbar" role="banner">
+      <div class="brand">
+        <span class="brand__dot" aria-hidden="true"></span>
+        <span class="brand__name">Brandon Woodard</span>
+      </div>
+
+      <nav class="nav" aria-label="Primary">
+        <button class="nav__btn" data-route="home" aria-current="page">Home</button>
+        <button class="nav__btn" data-route="works">Selected Works</button>
+      </nav>
+    </header>
+
+    <main class="content" role="main">
+      <!-- HOME -->
+      <section class="view view--active" data-view="home" aria-labelledby="home-title">
+        <div class="hero">
+          <div class="hero__left">
+            <h1 id="home-title" class="hero__title">Brandon Woodard</h1>
+
+            <div class="hero__panel">
+              <h2 class="section__title">about me</h2>
+
+              <!-- Exact text from your current Google Site -->
+              <p class="copy">
+                Brandon Woodard is a PhD candidate in Computer Science at Brown University and a researcher in the Brown Visual Computing Group. His work sits at the intersection of XR interaction and applied AI, where he designs and develops multimodal systems that expand how people perceive and interact through spatial audio, vision, and generative world models.
+              </p>
+
+              <p class="copy">
+                He works part-time at <a href="https://over.world/" target="_blank" rel="noreferrer">Overworld</a>, a generative world model startup.
+              </p>
+
+              <p class="meta">
+                <a href="https://www.linkedin.com/in/brandonjwoodard/" target="_blank" rel="noreferrer">LinkedIn</a>
+                <span class="meta__sep">·</span>
+                <a href="https://scholar.google.com/citations?hl=en&user=w_R7MMoAAAAJ" target="_blank" rel="noreferrer">Google Scholar</a>
+                <span class="meta__sep">·</span>
+                Contact: <a href="mailto:brandon_woodard@brown.edu">brandon_woodard@brown.edu</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="hero__right">
+            <!-- You can replace this with a local file later -->
+            <figure class="portrait">
+              <img
+                src="https://lh3.googleusercontent.com/sitesv/APaQ0SRHwdDva2mUSaZBnyBncazbVo9Nafb58R2uau8GhKGBgQ9QhXp7iLYBETx6LyCycpEeQBQ0z9YEx2N0DjcLBlyIR5d44aysEzOeN7ahCuSpwtk7PWXb4W0H8HQK26nVE0ZGeXYVe8bzZq4z-mURXjf12vffnupU2T5aHwNHI4_q7H_QdPgPvAKW5c5hg99WTS_JU8soPqsxiPxsFCSLtqh68wwkreAVbSTY%3Dw1280"
+                alt="Portrait"
+                loading="lazy"
+              />
+              <figcaption class="portrait__cap">XR interaction · spatial audio · applied AI</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <section class="section">
+          <h2 class="section__title">News</h2>
+
+          <div class="grid">
+            <article class="card">
+              <div class="card__media">
+                <img src="https://lh3.googleusercontent.com/sitesv/APaQ0SQj42Vg0XTeFhhY8HqH75vkxEiIYB7xioKeedVp9WVlrpDlESNxhKOKbKJHedFFMxVlNy0VoTAzICQ5zHoUvV6AnlhkMlQS8VuI4TyYaXXEu4ZsD_A9mKMbenCtPVQB-aQEmxkv433NTUMciVKtxCoO33Vy5SAplCxRiJHZyaXoe7Sglx6xm1WitH-G-wTD9ms54U0-fvUpdMinW6GhJ_jyT1QI_2usp-1N%3Dw1280" alt="AudioMiXR figure" loading="lazy" />
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">New Publication</h3>
+                <p class="copy">
+                  Our paper, "AudioMiXR: Spatial Audio Object Manipulation with 6DoF for Sound Design in Augmented Reality" now published in Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT):
+                  <a href="https://dl.acm.org/doi/10.1145/3749478" target="_blank" rel="noreferrer">https://dl.acm.org/doi/10.1145/3749478</a>
+                </p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__media">
+                <img src="https://lh3.googleusercontent.com/sitesv/APaQ0SR5LKhd3wDlJahzdXYHija9OLSKvIOZKMTkxu78VjmXL2d9f6f9FCHX_p9-Wh4TKRrM3Syj4GYsXygVxlOR5a-WpnNHhGGgr6_ELZjZIbePwOB0i3xL7DuG_mlvQmrtX_nqVXFkMFCXBL6fZIGdlh-EZf1of003sorx8MClTRU_aO6vULA8aaXySKrIxO1PamwJ5Yx5mAFC8Jm5k-gL1V5G47O8Nywn7i7m85A%3Dw1280" alt="Cam-2-Cam figure" loading="lazy" />
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">Cam-2-Cam Accepted to SUI</h3>
+                <p class="copy">
+                  Our paper, "Cam-2-Cam" will be presented at ACM SUI this November. See the preprint here:
+                  <a href="https://arxiv.org/abs/2504.20035" target="_blank" rel="noreferrer">https://arxiv.org/abs/2504.20035</a>
+                  <span class="muted">Description:</span> FOVs and screen real estate are limited on smartphones when it comes to smartphone-based AR interactions, so we used both the selfie camera and rear camera simultaneously to extend the interaction space!
+                </p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__body">
+                <h3 class="card__title">Unorthodox Views Podcast</h3>
+                <p class="copy">
+                  ️Exciting news: I was recently on a podcast for the first time ever after being invited as a guest for the “Unorthodox Views” podcast, hosted by, Dr.
+                  <a href="https://www.linkedin.com/in/krzysztof-pietroszek-phd-66b67721/" target="_blank" rel="noreferrer">Krzysztof Pietroszek, PhD</a>.
+                  In the clip below, Krzysztof and I wander down a rabbit hole that starts with VR design and AI realism and ends with the age-old riddle: Can we even prove that either of us exists?
+                </p>
+                <p class="copy">
+                  I close with a question I’m still thinking about:<br/>
+                  If something feels real to me in a virtual environment, is that enough? Does every truth need outside proof?
+                </p>
+                <p class="meta">
+                  <!-- Placeholder: drop your embed link or video file here -->
+                  <span class="pill">Add podcast clip →</span>
+                </p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__body">
+                <h3 class="card__title">Art / Press</h3>
+                <p class="copy">
+                  Work presented at a Neotranshumanist art exhibit in San Francisco and featured in SF Weekly article. See full article here: "A New Era of Art: Neotranshumanism Takes Center Stage with Ada Cyborg"
+                </p>
+                <p class="meta">
+                  <!-- SF Weekly blocks robots for some scrapers; keep the link and you can swap if it changes -->
+                  <a href="https://www.sfweekly.com/marketplace/a-new-era-of-art-neotranshumanism-takes-center-stage-with-ada-cyborg/article_d1c560ec-e409-11ef-b984-3fe6a064d9a1.html" target="_blank" rel="noreferrer">SF Weekly</a>
+                </p>
+                <div class="list">
+                  <a class="list__item" href="https://news.cornell.edu/stories/2023/10/robot-stand-mimics-your-movements-vr" target="_blank" rel="noreferrer">
+                    Robot stand-in mimics your movements in VR | Cornell Chronicle
+                  </a>
+                  <a class="list__item" href="https://www.browndailyherald.com/article/2023/11/brown-cornell-researchers-develop-vr-software-that-uses-robot-proxy-for-enhanced-remote-collaboration" target="_blank" rel="noreferrer">
+                    Brown, Cornell researchers develop VR software that uses robot proxy for enhanced remote collaboration
+                  </a>
+                  <a class="list__item" href="https://www.brown.edu/news/2023-10-26/vroxy" target="_blank" rel="noreferrer">
+                    Researchers develop VR software to control a robot proxy through natural movements
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2 class="section__title">Selected Works</h2>
+
+          <div class="grid">
+            <article class="card">
+              <div class="card__media">
+                <img src="https://lh3.googleusercontent.com/sitesv/APaQ0SRuolGtJ_J_zJngoKAr5nf1MXCQ9h1Xa4Q-GZmvEEL5H4lkdnOF6GZp3YaQdtruXIYSyWqXboBcYaRxm3Y1M5yZydRUe2vgKrstC6AGlticox9XoI0jIxaDLd5b8m-xsD-OgK0rR5bqMjzCGn6Yh07XjKN-RRd8r8cIXfThEQokgOWtI8ZrCYkEbRgMfBQSLmYsfa7bZhvsl7Y3I2HVh-BXitREjfCir4_8MkY%3Dw1280" alt="Cam-2-Cam figure" loading="lazy" />
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">Cam-2-Cam: Exploring the Design Space of Dual-Camera Interactions for Smartphone-based Augmented Reality</h3>
+                <p class="copy">
+                  Off-the-shelf smartphone-based AR systems typically use a single front-facing or rear-facing camera, which restricts user interactions to a narrow field of view and small screen size, thus reducing their practicality. We present Cam-2-Cam, an interaction concept implemented in three smartphone-based AR applications with interactions that span both cameras.
+                </p>
+                <p class="meta">
+                  Read the paper here:
+                  <a href="https://arxiv.org/abs/2504.20035" target="_blank" rel="noreferrer">https://arxiv.org/abs/2504.20035</a>
+                </p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__media">
+                <img src="https://lh3.googleusercontent.com/sitesv/APaQ0STALREhyzhdNm3OMoL0JeANtMvtwkkLvcws8TFyxVf4x4wsSQ9K0lu44TBElMlslNSwmJl2R8GGmji1uHpkvuyc9ntVsksj-coUkhg83CJdsnQKw2IO9bNVMJMcwDo9DkERlHLlvM9zi6Odn21_aQavewOnMZKQAdEGlJSyQ9TLgKQJ3UzABBh-HXqi7hVbp2jD9tIYYxThk4XCXjFwxw1PqYkp5LxWRCLU%3Dw1280" alt="VRoxy image" loading="lazy" />
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">VRoxy: Wide-Area Collaboration From an Office Using a VR-Driven Robotic Proxy</h3>
+                <p class="copy">
+                  Our team presented VRoxy at UIST 2023. VRoxy is designed to support large-area collaboration from a much smaller office using a VR-driven robotic proxy, accommodating asymmetric remote collaboration.
+                </p>
+                <p class="meta">
+                  Read the paper:
+                  <a href="https://dl.acm.org/doi/abs/10.1145/3586183.3606743" target="_blank" rel="noreferrer">https://dl.acm.org/doi/abs/10.1145/3586183.3606743</a><br/>
+                  Press releases:
+                  <a href="https://www.brown.edu/news/2023-10-26/vroxy" target="_blank" rel="noreferrer">News @ Brown</a>,
+                  <a href="https://news.cornell.edu/stories/2023/10/robot-stand-mimics-your-movements-vr" target="_blank" rel="noreferrer">Cornell Chronicle</a>
+                </p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__media">
+                <img src="https://lh3.googleusercontent.com/sitesv/APaQ0SSpgn4Cj7ZGb8__K5LmYsJi-YmN5GNIjztU9BqOtYswFIWUi1H1GDJY-sIQT9A8zU5DUGIKpM1lFD2fAiAwwaLy8t_QfiOC-IP5cx47q6RJljYQbuK82hPT3cy_z5jlYYwFZRdxWnr89xFbGCjyskXpR9BA85BwQOrc2v2FujdngsXMsywh6JKcUpBzRR8c6UQAhlbKOVTmqRr0VCfNU6XnDn7BLhnM2sGg2Po%3Dw1280" alt="Redirected walking figure" loading="lazy" />
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">A Quantitative Analysis of Redirected Walking in Virtual Reality Using Saccadic Eye Movements</h3>
+                <p class="copy">
+                  In this work we investigated redirected walking in virtual reality using saccadic eye movements to determine when to rotate the participant in their virtual environment. We tested participants by placing them into a virtual environment where they worked on completing a series of simple tasks while being rotated according to their saccadic eye movements at a randomized degree of rotation.
+                </p>
+                <p class="copy">
+                  After testing, our results displayed a marked difference between the participant’s movement in the virtual environment versus the real-world environment. This difference shows the potential of using saccadic eye movement to keep a user immersed even within a smaller than optimal play area.
+                </p>
+                <p class="meta">
+                  Read the paper:
+                  <a href="https://link.springer.com/chapter/10.1007/978-3-031-20716-7_16" target="_blank" rel="noreferrer">https://link.springer.com/chapter/10.1007/978-3-031-20716-7_16</a>
+                </p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__body">
+                <h3 class="card__title">Increasing the use of LiDAR<br/>for Forestry Applications</h3>
+                <p class="copy">
+                  We developed a model to identify more of the underlying structures captured by the Global Ecosystem Dynamics Investigation LiDAR (GEDI) aboard the International Space Station.
+                </p>
+                <p class="meta">
+                  Read the paper here:
+                  <a href="https://cs.brown.edu/media/filer_public/64/51/6451ed62-27fb-4e9f-a22f-a31646bd1c23/woodardbrandon.pdf" target="_blank" rel="noreferrer">https://cs.brown.edu/media/filer_public/64/51/6451ed62-27fb-4e9f-a22f-a31646bd1c23/woodardbrandon.pdf</a>
+                </p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__media">
+                <img src="https://lh3.googleusercontent.com/sitesv/APaQ0SSKozuOJyGTapGIoEoKirQNmf7-6KHfJyc_LmrULn6VdVR3CVaEehPpKQ7-Pg0DD0hJUueBkbBXBG1APtvck_r0VazUc2ckUkL7-ksVkRntSfyzOMKrHqCB4T-ypr6CLDWupt-TdfG4inXvfqEMKcrYNUDvH1pQA18lK1PYqFL_VyD9YLKMh7hAdSLXCOthA-yyl1_NEuFG%3Dw1280" alt="NASA mission data VR" loading="lazy" />
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">Visualizing NASA Space Mission data in Virtual Reality</h3>
+                <p class="copy">
+                  Under the leadership of Dr. Robert Anderson I developed a virtual reality platform that displays space exploration data from the NASA's Jet Propulsion Laboratory.
+                </p>
+                <p class="copy">
+                  The goal of this project is to stream line JPL's mission data onto a single platform where researchers and educators can access remotely without the need to visit the Regional Planetary Image Facility (RPIF) located at JPL. Mission data available on the platform include digitized maps, spacecraft manuals, rare photos, and 360 views of the target planet to learn about the mission in a first person perspective.
+                </p>
+                <p class="copy">
+                  The information is organized by a timeline of missions and their respective space bodies (planets, asteroids, interstellar,etc.).
+                </p>
+                <p class="copy">
+                  Target platforms are Google Daydream/Cardboard and Oculus.
+                </p>
+                <p class="meta"><span class="pill">Watch the video to see how it works here:</span></p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__media">
+                <img src="https://lh3.googleusercontent.com/sitesv/APaQ0SRzA7lrFPdGV6yF35jUV2QBRovOneZTC-0bq5_lORSKTQch84lE96CuSECIkhlaqYk5IYA96orQbrnvLSCUIZjoWB9W4jYtsQEjg6x8a4Xd2PWT9nIp7sGxZEsA3hCj3-4oC1mBaqkMeNiNLpfxIAA7CyeZLV2XvmqJ3w_Tr8bbudt-Q20SggsosfTAfDsPrMONWxUq9blV2Nw%3Dw1280" alt="3D printed hand" loading="lazy" />
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">Low-Cost 3D printed hand with flex sensors</h3>
+                <p class="copy">
+                  Working under the supervision of Dr. Krzystof Pietroszek and Dr. Christian Eckhardt, we developed a low-cost robotic hand with flex sensor hardware as an alternative to myo electric sensors typically used for prosthetics.
+                </p>
+                <p class="copy">
+                  This project was featured in CSUMB's University Magazine under 'A New Reality'.
+                  <a href="https://csumb.edu/magazine/new-reality/" target="_blank" rel="noreferrer">Read here!</a>
+                </p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card__media">
+                <img src="https://lh3.googleusercontent.com/sitesv/APaQ0SSWO4A8KsJIh3dOpGjNGBZok48Xnz-Ya6CnQlbwVmi-C1MXMwMuBbu7cZ3iLbw3UM-bOHW2hCRUH16GtP3SWCWHozFu4jLJS21w4F4SRCbqHIHMZNj0dBkUZN8bW-juQUbTNy6XF3jkqtouk7RavdYeEgwpHOH6474I821JSv5Yja46ZZ2cHuc_CwMirPLsz78CHxI5j34P%3Dw1280" alt="Wearable tech in VR" loading="lazy" />
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">Wearable Technology in VR</h3>
+                <p class="copy">
+                  Under the supervision of Dr. Krzysztof Pietroszek, my team and I develop a new way to interact in Virtual Reality. This involves an off the shelf smart watch and is intended for mobile-based head mounted displays (eg. Samsung Gear VR, Google Daydream/Cardboard)
+                </p>
+                <p class="copy">
+                  This was later accepted in the ACM's VRST conference where I presented our work in Munich, Germany at the Technical University of Munich.
+                </p>
+                <p class="meta">
+                  Publication can be found here,
+                  <a href="https://dl.acm.org/doi/10.1145/2993369.2996311" target="_blank" rel="noreferrer">ACM Digital Library</a>
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <footer class="footer">
+          <span>© Brandon Woodard - <a href="mailto:brandon_woodard@brown.edu">brandon_woodard@brown.edu</a></span>
+        </footer>
+      </section>
+
+      <!-- SELECTED WORKS TAB (EDGIER) -->
+      <section class="view" data-view="works" aria-labelledby="works-title">
+        <div class="worksHero">
+          <div>
+            <h1 id="works-title" class="worksHero__title">Selected Works</h1>
+            <p class="worksHero__sub">
+              A curated space for research + art. Sound comes alive here.
+            </p>
+          </div>
+
+          <div class="sound">
+            <button class="sound__btn" type="button" data-sound-toggle>
+              <span class="sound__led" aria-hidden="true"></span>
+              <span data-sound-label>Sound: Off</span>
+            </button>
+            <p class="sound__hint" data-sound-hint>
+              Browsers often block autoplay. Click “Sound” once to enable audio.
+            </p>
+          </div>
+        </div>
+
+        <div class="worksGrid">
+          <a class="workTile" href="https://dl.acm.org/doi/10.1145/3749478" target="_blank" rel="noreferrer">
+            <div class="workTile__media">
+              <img src="https://lh3.googleusercontent.com/sitesv/APaQ0SQj42Vg0XTeFhhY8HqH75vkxEiIYB7xioKeedVp9WVlrpDlESNxhKOKbKJHedFFMxVlNy0VoTAzICQ5zHoUvV6AnlhkMlQS8VuI4TyYaXXEu4ZsD_A9mKMbenCtPVQB-aQEmxkv433NTUMciVKtxCoO33Vy5SAplCxRiJHZyaXoe7Sglx6xm1WitH-G-wTD9ms54U0-fvUpdMinW6GhJ_jyT1QI_2usp-1N%3Dw1280" alt="AudioMiXR" loading="lazy" />
+            </div>
+            <div class="workTile__body">
+              <div class="workTile__kicker">IMWUT</div>
+              <div class="workTile__title">AudioMiXR</div>
+              <div class="workTile__meta">Spatial Audio Object Manipulation with 6DoF for Sound Design in Augmented Reality</div>
+            </div>
+          </a>
+
+          <a class="workTile" href="https://arxiv.org/abs/2504.20035" target="_blank" rel="noreferrer">
+            <div class="workTile__media">
+              <img src="https://lh3.googleusercontent.com/sitesv/APaQ0SRuolGtJ_J_zJngoKAr5nf1MXCQ9h1Xa4Q-GZmvEEL5H4lkdnOF6GZp3YaQdtruXIYSyWqXboBcYaRxm3Y1M5yZydRUe2vgKrstC6AGlticox9XoI0jIxaDLd5b8m-xsD-OgK0rR5bqMjzCGn6Yh07XjKN-RRd8r8cIXfThEQokgOWtI8ZrCYkEbRgMfBQSLmYsfa7bZhvsl7Y3I2HVh-BXitREjfCir4_8MkY%3Dw1280" alt="Cam-2-Cam" loading="lazy" />
+            </div>
+            <div class="workTile__body">
+              <div class="workTile__kicker">ACM SUI</div>
+              <div class="workTile__title">Cam-2-Cam</div>
+              <div class="workTile__meta">Dual-camera interactions that expand smartphone AR’s interaction space.</div>
+            </div>
+          </a>
+
+          <a class="workTile" href="https://www.brown.edu/news/2023-10-26/vroxy" target="_blank" rel="noreferrer">
+            <div class="workTile__media">
+              <img src="https://lh3.googleusercontent.com/sitesv/APaQ0STALREhyzhdNm3OMoL0JeANtMvtwkkLvcws8TFyxVf4x4wsSQ9K0lu44TBElMlslNSwmJl2R8GGmji1uHpkvuyc9ntVsksj-coUkhg83CJdsnQKw2IO9bNVMJMcwDo9DkERlHLlvM9zi6Odn21_aQavewOnMZKQAdEGlJSyQ9TLgKQJ3UzABBh-HXqi7hVbp2jD9tIYYxThk4XCXjFwxw1PqYkp5LxWRCLU%3Dw1280" alt="VRoxy" loading="lazy" />
+            </div>
+            <div class="workTile__body">
+              <div class="workTile__kicker">UIST</div>
+              <div class="workTile__title">VRoxy</div>
+              <div class="workTile__meta">Wide-area collaboration using a VR-driven robotic proxy.</div>
+            </div>
+          </a>
+
+          <div class="workTile workTile--ghost" role="group" aria-label="Placeholder">
+            <div class="workTile__body">
+              <div class="workTile__kicker">Drop-ins</div>
+              <div class="workTile__title">Add your artwork here</div>
+              <div class="workTile__meta">Replace this tile with your own images, captions, and audio-reactive pieces.</div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="footer footer--tight">
+          <span>© Brandon Woodard</span>
+        </footer>
+
+        <!-- Local audio file. Replace with your own: assets/audio/selected-works.wav -->
+        <audio id="works-audio" preload="auto" loop>
+          <source src="assets/audio/selected-works.wav" type="audio/wav" />
+        </audio>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>
